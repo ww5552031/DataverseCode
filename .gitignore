@@ -8,6 +8,7 @@
 /train.plugin/obj
 /train.plugin/bin
 /train.plugin/.vscode
+/WebResource/wwwroot/images/*
 /.vscode
 /.vs
 appsettings.json
