@@ -1,0 +1,10 @@
+{
+	"mcpServers": {
+		"my-mcp-server-d365": {
+			"url": "https://d365crm.crm5.dynamics.com/api/mcp",
+			"type": "http"
+		}
+		
+		
+	}
+}
